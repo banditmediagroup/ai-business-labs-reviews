@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Business Labs — Review Hub</title>
+<meta name="description" content="A private review space for AI Business Labs work in progress from Bandit Media Group.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  :root{
+    --bg:#faf9f5;
+    --ink:#1a1a1a;
+    --muted:#6b6b6b;
+    --line:#e8e4d9;
+    --accent:#1a1a1a;
+    --card:#ffffff;
+  }
+  html,body{background:var(--bg);color:var(--ink);font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5;}
+  body{min-height:100vh;display:flex;flex-direction:column;}
+  .wrap{width:100%;max-width:720px;margin:0 auto;padding:48px 24px 96px;flex:1;}
+  header{padding-bottom:48px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px;font-weight:500;}
+  h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:44px;line-height:1.1;letter-spacing:-.01em;margin-bottom:14px;}
+  .sub{color:var(--muted);font-size:16px;max-width:52ch;}
+  main{padding-top:40px;}
+  .section-title{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;font-weight:500;}
+  .reviews{display:flex;flex-direction:column;gap:14px;}
+  .review{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px;text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;}
+  .review:hover{transform:translateY(-1px);border-color:#d6d0bf;box-shadow:0 2px 14px rgba(26,26,26,.05);}
+  .review-top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:6px;}
+  .review-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:600;letter-spacing:-.005em;}
+  .review-date{font-size:12px;color:var(--muted);white-space:nowrap;letter-spacing:.04em;}
+  .review-desc{font-size:14px;color:var(--muted);}
+  .tag{display:inline-block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:3px 8px;border:1px solid var(--line);border-radius:999px;margin-top:10px;}
+  footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;font-size:12px;color:var(--muted);letter-spacing:.04em;}
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);}
+  footer a:hover{color:var(--ink);}
+  @media (max-width:520px){
+    .wrap{padding:32px 20px 64px;}
+    h1{font-size:34px;}
+    .review{padding:18px 20px;}
+    .review-top{flex-direction:column;align-items:flex-start;gap:4px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">AI Business Labs × Bandit Media Group</div>
+      <h1>Review Hub</h1>
+      <p class="sub">A running collection of work in progress for AI Business Labs to review. Click any item to open the full preview.</p>
+    </header>
+
+    <main>
+      <div class="section-title">Latest</div>
+      <div class="reviews">
+        <a class="review" href="./homepage-redesign/">
+          <div class="review-top">
+            <span class="review-title">Homepage Redesign</span>
+            <span class="review-date">Nov 2026</span>
+          </div>
+          <div class="review-desc">Proposed homepage layout, structure, and visual direction for aibusinesslabs.com.</div>
+          <span class="tag">Web Design</span>
+        </a>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    Prepared by <a href="https://banditmediagroup.com" target="_blank" rel="noopener">Bandit Media Group</a>
+  </footer>
+</body>
+</html>
